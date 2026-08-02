@@ -377,7 +377,7 @@ management related topics.
     Kanban board up during standups (which helps with discussing what
     has been done and what will come next) and drag tasks around as
     needed.
-* You only need one visualisation: [A simple burn-up chart](https://www.atlassian.com/agile/project-management/burn-up-chart)
+* You only need one visualisation: A simple [burn-up chart](https://www.atlassian.com/agile/project-management/burn-up-chart)
   ![Image of a burn-up chart](https://raw.githubusercontent.com/ben-denham/stay-on-target/main/screenshots/burnup.png)
   * A burn up chart tracks two lines against time:
     1. The "estimated days" of work completed so far
@@ -559,7 +559,7 @@ management related topics.
 
 * If you find yourself working on multiple projects at once, context
   switching can become a real productivity killer.
-* Inspired by [Time Management for Teacher's](https://youtu.be/SuhGwaZiNIk),
+* Inspired by [Time Management for Teachers](https://youtu.be/SuhGwaZiNIk),
   I use a simple document to manage context across projects.
 * The document looks something like this:
  ```
