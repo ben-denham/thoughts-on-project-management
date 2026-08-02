@@ -562,7 +562,7 @@ management related topics.
 * Inspired by [Time Management for Teacher's](https://youtu.be/SuhGwaZiNIk),
   I use a simple document to manage context across projects.
 * The document looks something like this:
-  ```
+ ```
 # TODO
 
 * Send a requirements meeting invite for project 1
@@ -579,8 +579,7 @@ management related topics.
 
 * We've decided to use a peer-to-peer solution because...
 * Still waiting to hear back from client about requirement X
-
-  ```
+ ```
 * The `TODO` section is a list of things that need your attention next
   (across any project).
   * If something is a priority that needs your attention soon, add it
