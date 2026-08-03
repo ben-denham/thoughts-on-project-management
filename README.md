@@ -41,7 +41,7 @@ management related topics.
   * DevOps/MLOps: Git, experimentation, testing, and deployment
   * Validation that a solution has
     [delivered value](https://youtu.be/DYvhC_RdIwQ)
-* Do NOT blindly adopt someone else's process in it's entirety
+* Do NOT blindly adopt someone else's process in its entirety
   * "Agile with a capital A" sold to your company will likely be full
     of unnecessary processes that aren't relevant to your team.
   * See: [Agile is Dead](https://youtu.be/a-BOSpxYJ9M).
@@ -55,6 +55,8 @@ management related topics.
     [Chesterton's Fence](https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_Fence))
   * Regularly review your team processes - if something isn't adding
     value, throw it out.
+  * Changes to process should be agreed to collectively by the team,
+    with confirmation by the project manager.
 * I have a similar philosophy for Git workflows, where there is a
   trade-off between picking a workflow that is simple vs. one that
   addresses specific issues you will run into.
@@ -70,11 +72,18 @@ management related topics.
   * E.g. Many developers spend their careers investing in skills for a
     specific operating system or text editor - don't force everyone to
     standardise unless you have a very good reason.
+  * There is a trade-off to make for any possible standard between the
+    benefits of standardisation and the benefits of autonomy.
+  * A good compromise can be to have "sane defaults" that all teams
+    should follow unless they have a good reason not to - avoiding a
+    large number of arbitrary differences while still allowing teams
+    to do their own thing where it makes sense.
 
 
 ## Regular Meetings
 
-* The fewer regularly scheduled meetings the better
+* A few regular meetings will likely be valuable, but the fewer the
+  better
   * There's nothing wrong with scheduling an ad-hoc meeting if you
     really need one later.
   * If you're sitting in a meeting that feels like people are having
@@ -99,7 +108,7 @@ management related topics.
       (business as usual) tasks (especially important if your team is
       responsible for system maintenance, as maintenance tasks are
       unpredictable).
-* Standups
+* Standups (typically daily)
   * Useful to keep a finger on the pulse of how everyone's going with
     their work and to spot issues before they result in a delay.
   * Each team member reports:
@@ -118,17 +127,22 @@ management related topics.
 * (Sprint) Retrospectives
   * A time to reflect on team processes and the project in general to
     identify issues and make changes
-  * I've found teams often don't have that much feedback to provide on
-    such a regular basis, so it is probably better to do as an ad-hoc
-    meeting when someone has an issue to raise (unless the environment
-    has low trust among colleagues and you feel a regular dedicated
-    venue for issues is important).
-  * Collect feedback in a grid of Start Doing, Stop Doing, Do More, Do
-    Less.
-  * Document decisions (with reasons) and assign action items to
-    individuals.
-  * A retrospective at the end of a project is also a good opportunity
-    to reflect on lessons learned.
+  * You probably don't need these - I've found teams often don't have
+    that much feedback to provide on such a regular basis, or don't
+    feel comfortable sharing feedback in an open forum.
+  * You're probably better off having short one-on-one check-ins
+    (particularly with juniors) to prompt introspection into where
+    they see inefficiencies, issues, annoyances. Ad-hoc meetings can
+    be used to propose changes to address these issues.
+  * Document change decisions (with reasons) and assign action items
+    to **individuals** (otherwise the [bystander effect](https://en.wikipedia.org/wiki/Bystander_effect) means
+    nothing will get done).
+  * A formal retrospective at the end of a project might still be a
+    good opportunity to reflect collectively as a team on lessons
+    learned (feedback for discussion might be best collected
+    anonymously beforehand).
+    * When collecting feedback, try guiding thinking with a grid of:
+      Start Doing, Stop Doing, Do More, Do Less.
 * (Sprint) Showcase
   * If you have stakeholders beyond the project team, then getting
     feedback on your work from them regularly is crucial (you might be
@@ -138,8 +152,33 @@ management related topics.
     when you have something to show.
 * Meetings in general
   * Every meeting needs a clear purpose like the ones above.
+    * Send an agenda, including the intended outcome/action for the
+      meeting.
   * If you don't come away with action items, what was the point of
     the meeting?
+  * Avoid cancelling meetings at the last minute, and don't let it
+    become a habit.
+  * Make meetings the right length
+    * If you need to make a quick decision from 2-3 people, just book
+      5-15 mins - no one said the minimum meeting booking has to be 30
+      minutes.
+    * If you need an in-depth discussion with stakeholders, book an
+      hour or even 2 hours.
+      * It might be hard to get a longer block of time from
+        stakeholders, but it's better than having a half hour meeting
+        that barely gets past the context and then having to book
+        another half hour the following week where you have to cover
+        the same context again.
+  * Keep meeting invite lists small
+    * Only invite people who need to be there to contribute to a
+      decision or are the ones who will be implementing the decision.
+  * Preparing pre-reading material for complex discussions is
+    worthwhile.
+    * It could save a lot of time if everyone read it in their own
+      time before the meeting (though no one ever does).
+    * It is *still* useful to organise your thoughts for how you will
+      provide the context to bring everyone up to speed during the
+      meeting.
 
 
 ## Requirements
@@ -302,6 +341,9 @@ management related topics.
   * They build a strong collective understanding of the requirements
     and design across the whole team right from the start of the
     project.
+  * They encourage **every** team member to actively consider the work
+    to estimate long they think a task will take, rather than
+    passively sitting back and letting others estimate.
 * Planning Poker may take a while (especially for teams new to it),
   but I have found it's always worth the time.
   * Take regular breaks (you can even have a special card to call for
