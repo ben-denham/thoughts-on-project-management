@@ -201,6 +201,33 @@ management related topics.
     business unit) is willing to dedicate time to it (if they're not
     willing to give up their own time, how do you know they're not
     just wasting yours?).
+* "There's no such thing as IT solutions, only IT problems"
+  * Don't make a technology choice the foundation of your project
+    * "We are going to help insurance assessors make more financially
+      prudent decisions with less effort" as the seed for a project is
+      more directly tied to business value and more open to a range of
+      solutions than "we are going to build an AI insurance claim
+      assessment tool".
+  * Every solution is really a process change for the user, where that
+    process change is supported by technology.
+  * One good way to discuss the requirements for a solution is to
+    completely forget about technology initially and just discuss what
+    a user needs to be able to do/achieve.
+    * This is particularly powerful for avoiding magical thinking
+      around technologies like AI: Start by describing how the desired
+      process would work without any AI (or even computers at all),
+      allowing for an infinite amount of human effort if needed - then
+      start thinking about where AI (or other tech) would be a good
+      fit for implementing part of the process.
+* Requirements gathering isn't a purely non-technical exercise
+  * It's very helpful for the architect of the solution to engage in
+    requirements gathering.
+  * While discussing requirements, ideas can begin forming about the
+    shape of possible solutions, often leading to questions that are
+    important for shaping the solution.
+  * Important to be able to push back against requirements that are
+    impossible to implement or go against the grain of available
+    technologies.
 * How to capture requirements:
   * Asking stakeholders for requirements directly almost never works.
   * Have a broad discussion about what they're trying to achieve, then
